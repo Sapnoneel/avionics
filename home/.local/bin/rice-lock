@@ -1,0 +1,3 @@
+#!/bin/sh
+#Lock via Quickshell; if Quickshell is not running, fall back to hyprlock so the screen never stays unlocked
+qs ipc call lock engage >/dev/null 2>&1 || exec hyprlock

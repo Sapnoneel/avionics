@@ -1,0 +1,47 @@
+# core
+hyprland
+hypridle
+hyprlock
+quickshell
+sddm
+stow
+# qt (shell runtime and shader build)
+qt6-declarative
+qt6-multimedia
+qt6-multimedia-ffmpeg
+qt6-shadertools
+qt6-svg
+qt6-wayland
+# audio and media
+pipewire-audio
+wireplumber
+libpulse
+cava
+playerctl
+mpv
+mpv-mpris
+ffmpeg
+# capture, clipboard, input
+grim
+slurp
+wl-clipboard
+cliphist
+wtype
+imagemagick
+obs-studio
+# system
+networkmanager
+brightnessctl
+inotify-tools
+libnotify
+jq
+python
+python-pillow
+ttf-jetbrains-mono-nerd
+# shell integrations (battery, bluetooth, power profiles, screen-share detection)
+upower
+bluez
+bluez-utils
+power-profiles-daemon
+xdg-desktop-portal-hyprland
+pipewire-pulse

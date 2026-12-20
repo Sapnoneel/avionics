@@ -1,0 +1,33 @@
+# secrets / personal
+oauth.json
+obs-password
+*.env
+
+# generated at runtime
+theme.json
+palettes.json
+themeColors.lua
+hypridle.conf
+wallpaper.json
+notifications.json
+
+# per-user state
+lock-settings.json
+power-policy.json
+lockscenes/current
+
+# python / venv
+obs-venv/
+__pycache__/
+*.pyc
+
+# backups, logs, editor
+*.bak
+*.orig
+*.log
+*.qslog
+.vscode/
+theme.conf.user
+
+# build output (rebuilt by scripts/build-shaders.sh)
+*.qsb

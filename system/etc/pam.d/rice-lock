@@ -1,0 +1,4 @@
+#%PAM-1.0
+# avionics lockscreen: no pam_faillock (the UI enforces escalating backoff), no fail delay
+auth       required     pam_unix.so     try_first_pass nullok nodelay
+account    include      system-auth

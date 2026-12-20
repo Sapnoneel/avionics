@@ -1,0 +1,9 @@
+# themed by the wallpaper palette, install the ones you use
+kitty
+thunar
+rofi
+btop
+fastfetch
+# AUR, Asus laptops only
+# asusctl
+# supergfxctl

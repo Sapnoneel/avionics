@@ -1,0 +1,109 @@
+singleton Theme 1.0 Theme.qml
+singleton Icons 1.0 Icons.qml
+singleton SystemStats 1.0 SystemStats.qml
+singleton VolumeStats 1.0 VolumeStats.qml
+singleton PowerControlsBridge 1.0 PowerControlsBridge.qml
+singleton NotificationsBridge 1.0 NotificationsBridge.qml
+singleton ObsStats 1.0 ObsStats.qml
+singleton RecordingOptionsBridge 1.0 RecordingOptionsBridge.qml
+singleton ScreenShareStats 1.0 ScreenShareStats.qml
+singleton ScreenshotBridge 1.0 ScreenshotBridge.qml
+singleton ClipboardBridge 1.0 ClipboardBridge.qml
+singleton BrightnessStats 1.0 BrightnessStats.qml
+singleton ClockBridge 1.0 ClockBridge.qml
+singleton TimeBridge 1.0 TimeBridge.qml
+singleton StopwatchState 1.0 StopwatchState.qml
+singleton LockSettings 1.0 LockSettings.qml
+singleton LockSettingsBridge 1.0 LockSettingsBridge.qml
+singleton WallpaperState 1.0 WallpaperState.qml
+singleton WallpaperPickerBridge 1.0 WallpaperPickerBridge.qml
+singleton HubBridge 1.0 HubBridge.qml
+singleton AudioActivity 1.0 AudioActivity.qml
+singleton CheatsheetBridge 1.0 CheatsheetBridge.qml
+singleton MediaBridge 1.0 MediaBridge.qml
+singleton AudioSinks 1.0 AudioSinks.qml
+singleton AudioApps 1.0 AudioApps.qml
+singleton OverviewBridge 1.0 OverviewBridge.qml
+Workspaces 1.0 Workspaces.qml
+WorkspaceButton 1.0 WorkspaceButton.qml
+Clock 1.0 Clock.qml
+Battery 1.0 Battery.qml
+Connectivity 1.0 Connectivity.qml
+Cava 1.0 Cava.qml
+SystemModule 1.0 SystemModule.qml
+SystemExpandedPopup 1.0 SystemExpandedPopup.qml
+VolumeOSD 1.0 VolumeOSD.qml
+ParticleSlider 1.0 ParticleSlider.qml
+DotText 1.0 DotText.qml
+PowerControlsOSD 1.0 PowerControlsOSD.qml
+PowerControlsIcon 1.0 PowerControlsIcon.qml
+PowerIcon 1.0 PowerIcon.qml
+RestartIcon 1.0 RestartIcon.qml
+SleepIcon 1.0 SleepIcon.qml
+LockIcon 1.0 LockIcon.qml
+CircuitBoard 1.0 CircuitBoard.qml
+NotificationsOSD 1.0 NotificationsOSD.qml
+NotificationFrame 1.0 NotificationFrame.qml
+NotificationTrayIcon 1.0 NotificationTrayIcon.qml
+NotificationsHistoryPanel 1.0 NotificationsHistoryPanel.qml
+RecordingTrayIcon 1.0 RecordingTrayIcon.qml
+RecordingOptionsMenu 1.0 RecordingOptionsMenu.qml
+RecordingHUDFrame 1.0 RecordingHUDFrame.qml
+RecordingHUDBackdrop 1.0 RecordingHUDBackdrop.qml
+ScreenshotController 1.0 ScreenshotController.qml
+ScreenshotSelector 1.0 ScreenshotSelector.qml
+CornerBrackets 1.0 CornerBrackets.qml
+ScreenshotEditor 1.0 ScreenshotEditor.qml
+AnnotationCanvas 1.0 AnnotationCanvas.qml
+ClipboardController 1.0 ClipboardController.qml
+ClipboardFrame 1.0 ClipboardFrame.qml
+ClipboardPanel 1.0 ClipboardPanel.qml
+BrightnessOSD 1.0 BrightnessOSD.qml
+LineSlider 1.0 LineSlider.qml
+BrightnessIcon 1.0 BrightnessIcon.qml
+ClockPanel 1.0 ClockPanel.qml
+CalendarGrid 1.0 CalendarGrid.qml
+EventForm 1.0 EventForm.qml
+TimeDaemon 1.0 TimeDaemon.qml
+ClockTabs 1.0 ClockTabs.qml
+ToolsView 1.0 ToolsView.qml
+ToolField 1.0 ToolField.qml
+TimerView 1.0 TimerView.qml
+AlarmsView 1.0 AlarmsView.qml
+StopwatchView 1.0 StopwatchView.qml
+CountdownsView 1.0 CountdownsView.qml
+PomodoroView 1.0 PomodoroView.qml
+TimeIndicator 1.0 TimeIndicator.qml
+SettingsView 1.0 SettingsView.qml
+LockController 1.0 LockController.qml
+DecodeText 1.0 DecodeText.qml
+LockField 1.0 LockField.qml
+LockShutter 1.0 LockShutter.qml
+LockDissolve 1.0 LockDissolve.qml
+PowerPolicy 1.0 PowerPolicy.qml
+LockSettingsPanel 1.0 LockSettingsPanel.qml
+LockTabs 1.0 LockTabs.qml
+LockSettingsView 1.0 LockSettingsView.qml
+PowerSettingsView 1.0 PowerSettingsView.qml
+PanelButton 1.0 PanelButton.qml
+PanelStepper 1.0 PanelStepper.qml
+PanelSegments 1.0 PanelSegments.qml
+PanelValueRow 1.0 PanelValueRow.qml
+WallpaperController 1.0 WallpaperController.qml
+WallpaperLayer 1.0 WallpaperLayer.qml
+WallpaperPicker 1.0 WallpaperPicker.qml
+HudButton 1.0 HudButton.qml
+SlideView 1.0 SlideView.qml
+HubPanel 1.0 HubPanel.qml
+DialView 1.0 DialView.qml
+WifiScanner 1.0 WifiScanner.qml
+DataPanel 1.0 DataPanel.qml
+BluetoothSection 1.0 BluetoothSection.qml
+HomeSection 1.0 HomeSection.qml
+BarTooltip 1.0 BarTooltip.qml
+CheatsheetController 1.0 CheatsheetController.qml
+CheatsheetPanel 1.0 CheatsheetPanel.qml
+MediaController 1.0 MediaController.qml
+MediaPanel 1.0 MediaPanel.qml
+OverviewController 1.0 OverviewController.qml
+OverviewPanel 1.0 OverviewPanel.qml

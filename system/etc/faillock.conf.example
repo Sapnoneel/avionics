@@ -1,0 +1,3 @@
+# avionics: loosened lockout, the lock UI has its own escalating backoff
+deny = 5
+unlock_time = 120

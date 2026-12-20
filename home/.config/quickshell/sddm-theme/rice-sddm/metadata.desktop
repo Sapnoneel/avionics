@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=Rice SDDM
+Description=Linux-Rice login theme
+Author=Sapnoneel
+Version=0.1
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=rice-sddm
+Theme-API=2.0
+QtVersion=6

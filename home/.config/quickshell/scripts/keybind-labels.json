@@ -1,0 +1,55 @@
+{
+  "labels": {
+    "SUPER+Q": ["APPS", "Terminal"],
+    "SUPER+E": ["APPS", "File manager"],
+    "SUPER+R": ["APPS", "App launcher"],
+
+    "SUPER+C": ["WINDOWS", "Close window"],
+    "SUPER+V": ["WINDOWS", "Toggle floating"],
+    "SUPER+P": ["WINDOWS", "Pseudotile"],
+    "SUPER+J": ["WINDOWS", "Toggle split direction"],
+    "SUPER+LEFT": ["WINDOWS", "Focus left"],
+    "SUPER+RIGHT": ["WINDOWS", "Focus right"],
+    "SUPER+UP": ["WINDOWS", "Focus up"],
+    "SUPER+DOWN": ["WINDOWS", "Focus down"],
+    "SUPER+MOUSE:272": ["WINDOWS", "Drag window"],
+    "SUPER+MOUSE:273": ["WINDOWS", "Resize window"],
+
+    "SUPER+S": ["WORKSPACES", "Toggle scratchpad"],
+    "SUPER+SHIFT+S": ["WORKSPACES", "Send window to scratchpad"],
+    "SUPER+MOUSE_DOWN": ["WORKSPACES", "Next workspace"],
+    "SUPER+MOUSE_UP": ["WORKSPACES", "Previous workspace"],
+
+    "SUPER+Z": ["RICE PANELS", "Keybind cheat sheet"],
+    "SUPER+SPACE": ["RICE PANELS", "Hub: network, Bluetooth, quick settings"],
+    "SUPER+ALT+C": ["RICE PANELS", "Clipboard history"],
+    "SUPER+ALT+T": ["RICE PANELS", "Clock, calendar and timers"],
+    "SUPER+ALT+W": ["RICE PANELS", "Wallpaper picker"],
+    "SUPER+TAB": ["RICE PANELS", "Workspace overview"],
+
+    "SUPER+ESCAPE": ["POWER & LOCK", "Power controls"],
+    "SUPER+L": ["POWER & LOCK", "Lock screen"],
+    "SUPER+SHIFT+L": ["POWER & LOCK", "Lock (hyprlock fallback)"],
+    "SUPER+ALT+L": ["POWER & LOCK", "Lock and power settings"],
+
+    "PRINT": ["CAPTURE", "Screenshot: region"],
+    "SHIFT+PRINT": ["CAPTURE", "Screenshot: full screen"],
+    "ALT+PRINT": ["CAPTURE", "Screenshot: active window"],
+    "SUPER+ALT+P": ["CAPTURE", "Pause / resume recording"],
+
+    "XF86AUDIORAISEVOLUME": ["MEDIA & SYSTEM", "Volume up"],
+    "XF86AUDIOLOWERVOLUME": ["MEDIA & SYSTEM", "Volume down"],
+    "XF86AUDIOMUTE": ["MEDIA & SYSTEM", "Mute speakers"],
+    "XF86AUDIOMICMUTE": ["MEDIA & SYSTEM", "Mute microphone"],
+    "XF86MONBRIGHTNESSUP": ["MEDIA & SYSTEM", "Brightness up"],
+    "XF86MONBRIGHTNESSDOWN": ["MEDIA & SYSTEM", "Brightness down"],
+    "XF86AUDIONEXT": ["MEDIA & SYSTEM", "Next track"],
+    "XF86AUDIOPAUSE": ["MEDIA & SYSTEM", "Play / pause"],
+    "XF86AUDIOPLAY": ["MEDIA & SYSTEM", "Play / pause"],
+    "XF86AUDIOPREV": ["MEDIA & SYSTEM", "Previous track"]
+  },
+  "extras": [
+    { "keys": ["SUPER", "1–0"], "group": "WORKSPACES", "label": "Go to workspace 1–10 (0 = 10)" },
+    { "keys": ["SUPER", "SHIFT", "1–0"], "group": "WORKSPACES", "label": "Move window to workspace 1–10" }
+  ]
+}

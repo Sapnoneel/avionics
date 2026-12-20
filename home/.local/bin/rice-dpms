@@ -1,0 +1,6 @@
+#!/bin/sh
+#usage: rice-dpms on|off
+case "$1" in
+  off) hyprctl dispatch 'hl.dsp.dpms({ action = "off" })' ;;
+  on)  hyprctl dispatch 'hl.dsp.dpms({ action = "on" })' ;;
+esac
