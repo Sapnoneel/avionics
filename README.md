@@ -87,6 +87,7 @@ System-level pieces (installed by `--system`): the SDDM theme in `/usr/share/sdd
 
 ## Known limitations
 
+- `install.sh` has not been run on a clean system yet, so expect to fix small things on first install. Issues and PRs are welcome.
 - Built around one laptop and one monitor size (1920x1080). Other resolutions are untested.
 - Arch-based only. Needs Hyprland with the Lua config (0.55+).
 - The System Module (power profiles, GPU modes) is paused. Its files are kept but not loaded.
