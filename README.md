@@ -14,7 +14,7 @@ Tested on: Asus TUF Gaming F15, EndeavourOS, Hyprland 0.56.2 (Lua config), Quick
 |---|---|
 | **Bar** | Left-side vertical bar with parallelogram modules: workspaces, live audio visualizer (cava), clock, battery, Wi-Fi/Bluetooth, notification and recording tray icons, timer indicator, hover tooltips |
 | **Hub** (`SUPER+Space`) | HOME / NETWORK / BLUETOOTH deck: toggle tiles, volume and brightness rulers, rolling Wi-Fi and Bluetooth dials with pairing, connect, forget and password prompts |
-| **Orrery** (`SUPER+ALT+W`) | Wallpaper picker with ten shader transitions and live video wallpapers. The wallpaper palette themes the shell, kitty, rofi, Thunar/GTK, VS Code, btop, fastfetch, Hyprland borders and the SDDM theme |
+| **Orrery** (`SUPER+ALT+W`) | Wallpaper picker with nine shader transitions plus a random mode and live video wallpapers. The wallpaper palette themes the shell, kitty, rofi, Thunar/GTK, VS Code, btop, fastfetch, Hyprland borders and the SDDM theme |
 | **Lock screen** (`SUPER+L`) | Native Quickshell session lock: ASCII scene backgrounds, decoding clock, glyph-stream password field, escalating lockout, dissolve and shutter transitions. hyprlock stays as a fallback (`SUPER+SHIFT+L`) |
 | **SDDM theme** | Matching login screen with the same glyph field and ASCII background |
 | **Power controls** (`SUPER+Escape`) | Shutdown, restart, sleep and lock as IC chips that snap onto a circuit board |

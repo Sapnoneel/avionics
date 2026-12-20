@@ -34,6 +34,8 @@ say "6/6 system files"
 if [ "$SYSTEM" -eq 1 ]; then
   sudo install -d /usr/share/sddm/themes/rice-sddm
   sudo cp -r home/.config/quickshell/sddm-theme/rice-sddm/. /usr/share/sddm/themes/rice-sddm/
+  sudo touch /usr/share/sddm/themes/rice-sddm/theme.conf.user
+  sudo chown "$USER" /usr/share/sddm/themes/rice-sddm/theme.conf.user
   sudo install -Dm644 system/etc/sddm.conf.d/10-rice-theme.conf /etc/sddm.conf.d/10-rice-theme.conf
   sudo install -Dm644 system/etc/pam.d/rice-lock /etc/pam.d/rice-lock
   sudo systemctl enable sddm
