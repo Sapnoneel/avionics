@@ -8,6 +8,12 @@ avionics is my complete Wayland desktop, built from scratch on [Hyprland](https:
 
 Tested on: Asus TUF Gaming F15, EndeavourOS, Hyprland 0.56.2 (Lua config), Quickshell 0.3.1, 1920x1080 @ 144 Hz.
 
+## Demo
+
+https://github.com/user-attachments/assets/eec81157-ca9f-4e0c-9da6-1acba425089d
+
+5-minute highlights, compressed for GitHub so small text is soft. Full-quality 17-minute walkthrough: [Google Drive](https://drive.google.com/file/d/1W4FtHvvgStj5_rTTC5iOHxLVHUuriqfO/view?usp=sharing).
+
 ## Features
 
 | | |
